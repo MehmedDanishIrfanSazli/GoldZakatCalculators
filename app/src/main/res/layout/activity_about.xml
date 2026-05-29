@@ -2,57 +2,119 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="20dp">
+    android:background="#FFF8E1">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:padding="24dp">
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="About Gold Zakat Calculator"
-            android:textSize="24sp"
-            android:textStyle="bold" />
+            android:text="About Application"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#6F4E37"
+            android:gravity="center" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="This application is developed to estimate zakat payment for gold keeping and gold wearing."
-            android:textSize="16sp" />
+            android:text="Gold Zakat Calculator"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#4E342E"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="Developer Details"
-            android:textSize="20sp"
-            android:textStyle="bold" />
+            android:text="Version 1.0"
+            android:textSize="14sp"
+            android:textColor="#5D4037"
+            android:gravity="center"
+            android:layout_marginTop="5dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Name: MUHAMMAD DANISH IRFAN BIN MOHD SAZLI&#10;Student Number: 2025388695&#10;Group: RCDCS2514A&#10;Programme Code: ICT602"
-            android:textSize="16sp" />
+            android:text="This application is developed to estimate zakat payment for gold keeping and gold wearing based on gold weight, gold type, and current gold value per gram."
+            android:textSize="16sp"
+            android:textColor="#4E342E"
+            android:gravity="center"
+            android:layout_marginTop="20dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#F5E6C8"
+            android:padding="18dp"
+            android:layout_marginTop="25dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Developer Information"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#6F4E37"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Name: MUHAMMAD DANISH IRFAN BIN MOHD SAZLI"
+                android:textSize="15sp"
+                android:textColor="#4E342E"
+                android:layout_marginTop="15dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student Number: 2025388695"
+                android:textSize="15sp"
+                android:textColor="#4E342E"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Group: RCDCS2514A"
+                android:textSize="15sp"
+                android:textColor="#4E342E"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Programme Code: ICT602"
+                android:textSize="15sp"
+                android:textColor="#4E342E"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
 
         <TextView
             android:id="@+id/tvGithubLink"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:text="Application Website: https://github.com/MehmedDanishIrfanSazli/GoldZakatCalculator"
+            android:text="Application Website: https://github.com/MehmedDanishIrfanSazli/GoldZakatCalculators"
+            android:textSize="15sp"
             android:textColor="#1565C0"
             android:autoLink="web"
-            android:textSize="16sp" />
+            android:layout_marginTop="25dp" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
             android:text="Copyright © 2026 MUHAMMAD DANISH IRFAN BIN MOHD SAZLI. All rights reserved."
-            android:textSize="16sp" />
+            android:textSize="13sp"
+            android:textColor="#5D4037"
+            android:gravity="center"
+            android:layout_marginTop="30dp" />
 
     </LinearLayout>
 </ScrollView>

@@ -9,7 +9,7 @@ import android.view.MenuItem
 
 class MainActivity : AppCompatActivity() {
 
-    private val appUrl = "https://github.com/MehmedDanishIrfanSazli/GoldZakatCalculator"
+    private val appUrl = "https://github.com/MehmedDanishIrfanSazli/GoldZakatCalculators"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -62,6 +62,11 @@ class MainActivity : AppCompatActivity() {
             tvTotalValue.text = "Total Gold Value: RM %.2f".format(totalGoldValue)
             tvPayableValue.text = "Zakat Payable Value: RM %.2f".format(payableValue)
             tvZakat.text = "Total Zakat: RM %.2f".format(zakat)
+            Toast.makeText(
+                this,
+                "Zakat calculated successfully",
+                Toast.LENGTH_SHORT
+            ).show()
         }
 
         btnReset.setOnClickListener {
